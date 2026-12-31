@@ -10,6 +10,18 @@ Service failures are displayed in the form, with a direct-email fallback.
 Selecting Contact in either navigation returns to the contact cards. The
 Location card opens Google Maps for Kathmandu, Nepal.
 
+## Deployment
+
+Deploy this Vite project to Vercel using `npm run build` and the `dist` output
+directory. Production: https://birendra-portfolio-lake.vercel.app.
+
+The intended custom domain is `birendra.me`. Register it first, then add it to
+the Vercel project and apply the DNS records Vercel provides at the domain's
+registrar. Changing site metadata does not register or connect a domain.
+
+Run `npx vercel deploy --prod` to deploy updates. Automatic GitHub deployments
+require installing the Vercel GitHub integration and connecting the repository.
+
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
 Currently, two official plugins are available:
