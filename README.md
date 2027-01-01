@@ -22,6 +22,12 @@ registrar. Changing site metadata does not register or connect a domain.
 Run `npx vercel deploy --prod` to deploy updates. Automatic GitHub deployments
 require installing the Vercel GitHub integration and connecting the repository.
 
+## Layout
+
+Home and panel layouts span the full viewport. Side padding comes from
+`--gutter` in `src/index.css`, which keeps content within 1760px on very large
+screens.
+
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
 Currently, two official plugins are available:

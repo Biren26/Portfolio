@@ -1,7 +1,7 @@
 import emailjs from '@emailjs/browser'
 import {
   SiCplusplus, SiDjango, SiDocker, SiFastapi, SiGit, SiGithub, SiHtml5,
-  SiHuggingface, SiJavascript, SiJupyter, SiLangchain, SiMysql, SiNextdotjs,
+  SiHuggingface, SiJavascript, SiJupyter, SiLangchain, SiLanggraph, SiMysql, SiNextdotjs,
   SiOpencv, SiPandas, SiPostgresql, SiPython, SiReact, SiTailwindcss,
   SiTypescript, SiNodedotjs,
 } from '@icons-pack/react-simple-icons'
@@ -430,6 +430,12 @@ function App() {
               I build thoughtful software and machine learning solutions,
               turning complex ideas into practical digital experiences.
             </p>
+            <div className="hero-actions">
+              <button type="button" className="hero-primary" onClick={() => openPanel('projects')}>
+                Explore My Work <span aria-hidden="true">→</span>
+              </button>
+              <button type="button" onClick={() => openPanel('about')}>Learn More</button>
+            </div>
           </div>
 
           <div className="portrait-wrap" aria-label="Portrait of Birendra Rawat">
@@ -440,13 +446,13 @@ function App() {
         </section>
 
         <section className="partners" aria-label="Technology specialties">
-          <p>CORE FOCUS</p>
+          <p>CURRENT FOCUS</p>
           <div className="technology-logos">
-            <span className="python-logo" title="Python"><SiPython /> <small>Python</small></span>
-            <span className="react-logo" title="React"><SiReact /> <small>React</small></span>
-            <span className="fastapi-logo" title="FastAPI"><SiFastapi /> <small>FastAPI</small></span>
             <span className="postgres-logo" title="PostgreSQL"><SiPostgresql /> <small>PostgreSQL</small></span>
-            <span className="pandas-logo" title="Pandas"><SiPandas /> <small>Pandas</small></span>
+            <span className="nextjs-logo" title="Next.js"><SiNextdotjs /> <small>Next.js</small></span>
+            <span className="fastapi-logo" title="FastAPI"><SiFastapi /> <small>FastAPI</small></span>
+            <span className="llm-logo" title="LLM"><SiHuggingface /> <small>LLM</small></span>
+            <span className="agent-logo" title="AI Agent"><SiLanggraph /> <small>AI Agent</small></span>
           </div>
         </section>
 
